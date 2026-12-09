@@ -4,7 +4,7 @@
 
 | Click | What happens |
 |---|---|
-| The wide or portrait monitor | Projects — WordPress sites built with Elementor and ACF |
+| The wide or portrait monitor | Projects — a featured Suki POS case study, then WordPress sites built with Elementor and ACF |
 | Shelf doors (About me · Projects · Contact) | The door swings open and the panel opens. The phone lives behind the Contact door and still rings now and then |
 | Books on top of the shelf | Says something |
 | PC tower | Cycles the RGB lighting |

@@ -1,5 +1,5 @@
 import { createScene, drawPortrait, W, H } from './scene.js';
-import { PROFILE, ABOUT, PROJECTS, CONTACT, STATUS, SPOTIFY, NOW_PLAYING_URL, DISCORD_ID, WEATHER_AT } from './content.js';
+import { PROFILE, ABOUT, FEATURED, PROJECTS, CONTACT, STATUS, SPOTIFY, NOW_PLAYING_URL, DISCORD_ID, WEATHER_AT } from './content.js';
 
 const stage = document.getElementById('stage');
 const canvas = document.getElementById('room');
@@ -135,7 +135,24 @@ const PANELS = {
   }),
   projects: () => ({
     title: 'Projects',
-    html: PROJECTS.map((g) => `
+    html: `
+      <h3>Featured: my own product</h3>
+      <article class="featured">
+        <div class="featured-head">
+          <div>
+            <div class="featured-name">${esc(FEATURED.name)}</div>
+            <div class="featured-tag">${esc(FEATURED.tagline)}</div>
+          </div>
+          <a class="featured-cta" href="${FEATURED.url}" target="_blank" rel="noopener noreferrer">Visit ↗</a>
+        </div>
+        <h4>The problem</h4>
+        <p>${esc(FEATURED.problem)}</p>
+        <h4>What I built</h4>
+        <ul class="featured-list">${FEATURED.built.map((b) => `<li>${esc(b)}</li>`).join('')}</ul>
+        <h4>Stack</h4>
+        <ul class="chips">${FEATURED.stack.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>
+        <p class="featured-family">${esc(FEATURED.family)}</p>
+      </article>` + PROJECTS.map((g) => `
       <h3>${esc(g.group)}</h3>
       <ul class="projects">${g.items.map(([n, url, img]) => `
         <li><a href="${url}" target="_blank" rel="noopener noreferrer">
