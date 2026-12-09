@@ -15,6 +15,23 @@ export const ABOUT = [
   'Away from the desk I recharge with video games and time with family and friends. And Mochi, obviously.',
 ];
 
+// the case study pinned at the top of the Projects panel
+export const FEATURED = {
+  name: 'Suki POS',
+  tagline: 'A point-of-sale system for small Filipino shops, built and run by me',
+  url: 'https://suki-pos.pages.dev/',
+  problem: 'Small restaurants and sari-sari style variety stores in the Philippines still run on paper and memory. Most POS systems cost too much, need special hardware, or expect a developer to set them up.',
+  built: [
+    'Cashier POS that works on any phone, tablet or laptop, installable as a PWA',
+    'Kitchen display and order-status screen so orders flow from counter to kitchen',
+    'Owner dashboard: menu and inventory, sales, staff accounts',
+    'Online ordering for variety stores with delivery riders and cash on delivery',
+    'Multi-business SaaS: each owner signs up and runs their own shop, with a super-admin view over all of them',
+  ],
+  stack: ['JavaScript', 'PWA', 'Cloudflare Pages', 'Supabase', 'Figma'],
+  family: 'The same platform now powers two spin-offs: Suki Hardware (for hardware and construction supply stores) and Suki Sounds (for sound-equipment rental and sales shops).',
+};
+
 export const PROJECTS = [
   { group: 'WordPress + Elementor', items: [
     ['Matthew Hussey', 'https://matthewhussey.com/', 'matthewhussey'],
@@ -53,6 +70,7 @@ export const STATUS = [
   'Topz is building something in WordPress',
   'Topz is pushing pixels around in Figma',
   'Topz is chasing a CSS bug',
+  'Topz is shipping a Suki POS update',
   'Mochi is supervising',
 ];
 

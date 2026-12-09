@@ -189,6 +189,30 @@ main {
 .projects a:hover, .projects a:focus-visible { box-shadow: inset 0 0 0 2px var(--teal); outline: none; }
 .projects a:hover span { color: var(--teal-light); }
 
+.featured {
+  background: var(--panel-2);
+  box-shadow: inset 0 0 0 2px var(--teal);
+  padding: 14px 16px 6px;
+  margin-bottom: 8px;
+}
+.featured-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; margin-bottom: 6px; }
+.featured-name { font: 600 24px 'Pixelify Sans', monospace; color: var(--teal-light); }
+.featured-tag { color: var(--muted); }
+.featured-cta {
+  font: 600 17px 'Pixelify Sans', monospace;
+  background: var(--teal); color: #062a2e !important;
+  text-decoration: none; padding: 6px 12px;
+  box-shadow: 3px 3px 0 var(--shadow);
+}
+.featured-cta:hover, .featured-cta:focus-visible { background: var(--teal-light); outline: none; }
+.featured h4 { font: 600 16px 'Pixelify Sans', monospace; color: var(--ink); margin: 12px 0 4px; }
+.featured-list { margin: 0 0 8px; padding-left: 20px; }
+.featured-list li { margin-bottom: 2px; }
+.featured-list li::marker { content: '▸ '; color: var(--teal); }
+.chips { list-style: none; padding: 0; margin: 0 0 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.chips li { background: var(--panel); box-shadow: inset 0 0 0 2px var(--line); padding: 2px 10px; font-size: 19px; }
+.featured-family { color: var(--muted); }
+
 .lead { color: var(--muted); }
 .contact { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .contact a {
